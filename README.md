@@ -62,6 +62,20 @@ python walkforward.py --config config.json --csv data.csv --symbol BTC/USDT:USDT
 
 Geeft per window train/test performance en gemiddelde score.
 
+## Bestanden downloadbaar maken (ZIP)
+
+Je kunt een schone downloadbare ZIP van de huidige branch maken met:
+
+```bash
+./scripts/make_release.sh
+```
+
+Dit maakt:
+
+- `dist/kinksearch-bot.zip`
+
+Je kunt dit bestand direct uploaden naar GitHub Releases, delen met anderen, of lokaal downloaden/kopiëren.
+
 ## Config highlights
 
 Belangrijkste velden in `config.example.json`:
